@@ -70,7 +70,9 @@ nav:
   - thesis:
       - Proposals: Thesis/thesis.md
       - How to write: Thesis/How_to_write.md
-  - Grains of Insight: grain.md
+  - Grains of Insight:
+      - grain/index.md
+      - First visit to Korea: grain/first.md
 
 extra:
   social:
