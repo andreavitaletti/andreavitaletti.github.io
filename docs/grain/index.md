@@ -28,16 +28,6 @@ Cooking.
 * [Visualize the ontology](https://service.tib.eu/webvowl/#iri=https://gist.githubusercontent.com/andreavitaletti/fcfc9bc2a7ffea9496e184542141202f/raw/666d8fa9357a8c712ef9aec3057c08cfb7341c51/gistfile1.txt)
 * [The turtle file](https://gist.githubusercontent.com/andreavitaletti/fcfc9bc2a7ffea9496e184542141202f/raw/666d8fa9357a8c712ef9aec3057c08cfb7341c51/gistfile1.txt)
 
-## 4th International Summer School of Scientific and Computational Gastronomy and II International Workshop of Scientific and Computational Gastronomy
-
-We presented our project at the [4th International Summer School of Scientific and Computational Gastronomy](https://www.futurecookinglab.it/?page_id=1721&lang=en) and at the [II International Workshop of Scientific and Computational Gastronomy](https://scientificgastronomy.org/education/workshops/workshop-2026/)
-
-![](assets/rice4.png)
-
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQkauCk-OABsoCJex4lAdaA6Gmzj35hQPvBY0fgMAQbX8wJHZm6sjn22PHV-GUmnqTkicwvBnBh2WfU/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="1058" height="624" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQ6OXOtkIWv4EUS8UO-nkNTl3nm8uRE31sqjNTF6JLiNzTSHZH-1g2Al9h1QSNzxvz9vxayj6gpvsXz/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
 ## References
 
 * [An article on the Indian Express](https://indianexpress.com/article/long-reads/how-ai-data-computational-gastronomy-redefining-flavour-pairings-10863553/)
@@ -48,5 +38,6 @@ We presented our project at the [4th International Summer School of Scientific a
 
 ## Acknowledgments
 
-This work was supported in part by the Italian Ministry of Foreign Affairs and International Cooperation, grant number KR26GR07
-![](assets/logo_MAECI.png)
+This work was supported in part by the Italian Ministry of Foreign Affairs and International Cooperation, grant number KR26GR07.
+
+![Italian Ministry of Foreign Affairs and International Cooperation](assets/logo_MAECI.png){ width="320" }

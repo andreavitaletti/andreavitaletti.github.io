@@ -16,6 +16,7 @@ markdown_extensions:
   - pymdownx.critic:
       mode: accept
   - admonition
+  - attr_list
   - pymdownx.details
   - pymdownx.superfences:
       custom_fences:
@@ -72,6 +73,7 @@ nav:
       - How to write: Thesis/How_to_write.md
   - Grains of Insight:
       - grain/index.md
+      - News and Events: grain/news.md
       - First visit to Korea: grain/first.md
 
 extra:
