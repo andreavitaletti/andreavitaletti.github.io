@@ -124,4 +124,4 @@ Place the above file in a folder with the audio file audio.mp3, Name the file au
 Publish a message with topic **mp3/command**, value **play** or **stop**
 
 !!! note
-   the broker is wss://broker.emqx.io:8084/mqtt and correnspond to mqtt://broker.emqx.io:1883, namely tcp://broker.emqx.io:1883 on https://testclient-cloud.mqtt.cool/
+    the broker is wss://broker.emqx.io:8084/mqtt and correnspond to mqtt://broker.emqx.io:1883, namely tcp://broker.emqx.io:1883 on https://testclient-cloud.mqtt.cool/
