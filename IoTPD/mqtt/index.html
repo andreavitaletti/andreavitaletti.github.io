@@ -1609,11 +1609,16 @@
 <p><img alt="" src="../img/CMQTT.png" /></p>
 <div class="admonition exercise">
 <p class="admonition-title">Exercise</p>
-<p>Modify the code to send readings from the potentiometer by the ADC</p>
+<p>Run the code on a real ESP32</p>
 </div>
+<div class="admonition hint">
+<p class="admonition-title">Hint</p>
+<p>It is a simple as: 1) copy the code, 2) set the WiFi ssid and password with the parameters of your WiFi, 3) Install the PubSubClient library by Nick O'Leary, 4) compile and uplad the code in Arduino IDE, 5) test as in the simulatino via <a href="https://testclient-cloud.mqtt.cool/">https://testclient-cloud.mqtt.cool/</a></p>
+</div>
+<p><img alt="" src="../img/lib.png" /></p>
 <div class="admonition exercise">
 <p class="admonition-title">Exercise</p>
-<p>Run the code on a real ESP32</p>
+<p>Modify the code to send readings from the potentiometer by the ADC</p>
 </div>
 <div class="admonition exercise">
 <p class="admonition-title">Exercise</p>
@@ -1625,7 +1630,7 @@
 </div>
 
 <p>Go to <a href="https://testclient-cloud.mqtt.cool/">https://testclient-cloud.mqtt.cool/</a> connect and subscribe to <strong>avitaletti/feeds/potentiometer</strong> to receive the reading of the potentiometer while publish to <strong>avitaletti/feeds/threshold</strong> with a value from 0 to 4095 to change the value of the threshold to turn on the led</p>
-<p><img alt="" src="img/CMQTTPS.png" /></p>
+<p><img alt="" src="../img/CMQTTPS.png" /></p>
 <div class="admonition exercise">
 <p class="admonition-title">Exercise</p>
 <p>Now connect two real ESP32!</p>
