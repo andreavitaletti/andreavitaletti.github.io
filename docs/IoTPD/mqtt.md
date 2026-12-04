@@ -1,5 +1,8 @@
 # MQTT
 
+!!! warning
+    ESP32 WiFi **ONLY SUPPORTS** 2.4GHz. IPhone or Android can be 5GHz. Be sure to allow 2.4Ghz connectivity
+
 ## [MQTT Publish](https://wokwi.com/projects/479322059621271553)
 
 <div style="height: 80vh; min-height: 500px; overflow: auto; resize: vertical; border: 1px solid #ccc;">
