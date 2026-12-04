@@ -17,6 +17,9 @@ Go to [https://testclient-cloud.mqtt.cool/](https://testclient-cloud.mqtt.cool/)
     Modify the code to send readings from the potentiometer by the ADC
 
 !!! exercise
+    Run the code on a real ESP32
+
+!!! exercise
     Modify the code to recive commands on the ESP32, not simply send random numbers
 
 ## [MQTT Publish/Subscribe](https://wokwi.com/projects/367405831605855233)
