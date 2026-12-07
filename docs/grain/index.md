@@ -23,10 +23,11 @@ Cooking.
 
 ## A first attempt of an ontology on rice in gastronomy
 
-<iframe src="https://service.tib.eu/webvowl/#iri=https://gist.githubusercontent.com/andreavitaletti/fcfc9bc2a7ffea9496e184542141202f/raw/666d8fa9357a8c712ef9aec3057c08cfb7341c51/gistfile1.txt" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe src="https://service.tib.eu/webvowl/#iri=https://raw.githubusercontent.com/andreavitaletti/grainData/refs/heads/master/rice.0.4.2.ttl" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
-* [Visualize the ontology](https://service.tib.eu/webvowl/#iri=https://gist.githubusercontent.com/andreavitaletti/fcfc9bc2a7ffea9496e184542141202f/raw/666d8fa9357a8c712ef9aec3057c08cfb7341c51/gistfile1.txt)
-* [The turtle file](https://gist.githubusercontent.com/andreavitaletti/fcfc9bc2a7ffea9496e184542141202f/raw/666d8fa9357a8c712ef9aec3057c08cfb7341c51/gistfile1.txt)
+* [Visualize the ontology](https://service.tib.eu/webvowl/#iri=https://raw.githubusercontent.com/andreavitaletti/grainData/refs/heads/master/rice.0.4.2.ttl)
+* [The turtle file](https://raw.githubusercontent.com/andreavitaletti/grainData/refs/heads/master/rice.0.4.2.ttl)
+* [Our code repo](https://github.com/andreavitaletti/grainData)
 
 ## References
 
@@ -35,6 +36,11 @@ Cooking.
 * [RiceVarMap](https://ricevarmap.ncpgr.cn/v3/)
 * [Phenotype and GWAS Information](https://ricevarmap.ncpgr.cn/v3/phenos/)
 * [DB on rice](https://iric.irri.org/resources/rice-databases)
+* [Giallozafferano](https://www.giallozafferano.it/)
+* [Accademia Italiana della Cucina](https://www.accademiaitalianadellacucina.it/)
+* [Korean Recipes Archive](https://kfoodarchive.com/en)
+* [My Korean Recipes](https://mykoreankitchen.com/)
+* [Ente Nazionale Risi](https://www.enterisi.it/)
 
 ## Acknowledgments
 
